@@ -17,9 +17,17 @@ export type ParsedSubscription = {
   clarification_question: string | null;
 };
 
-const openai = new OpenAI({
-  apiKey: process.env.OPENAI_API_KEY,
-});
+export function getOpenAI() {
+  const apiKey = process.env.OPENAI_API_KEY;
+
+  if (!apiKey) {
+    throw new Error("Missing OPENAI_API_KEY");
+  }
+
+  return new OpenAI({ apiKey });
+}
+
+const openai = getOpenAI();
 
 const SYSTEM_PROMPT = `Ты помощник Telegram-бота для учёта подписок. Пользователь пишет на русском в свободной форме.
 
