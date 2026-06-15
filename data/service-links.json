@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "netflix",
+    "display_name": "Netflix",
+    "cancel_url": "https://www.netflix.com/cancelplan",
+    "aliases": ["нетфликс"]
+  },
+  {
+    "slug": "spotify",
+    "display_name": "Spotify",
+    "cancel_url": "https://www.spotify.com/account/subscription/",
+    "aliases": ["спотифай"]
+  },
+  {
+    "slug": "youtube-premium",
+    "display_name": "YouTube Premium",
+    "cancel_url": "https://www.youtube.com/paid_memberships",
+    "aliases": ["ютуб премиум", "youtube premium", "ютуб"]
+  },
+  {
+    "slug": "apple-music",
+    "display_name": "Apple Music",
+    "cancel_url": "https://support.apple.com/ru-ru/HT201383",
+    "aliases": ["эпл музыка", "apple music"]
+  },
+  {
+    "slug": "kinopoisk",
+    "display_name": "Кинопоиск",
+    "cancel_url": "https://www.kinopoisk.ru/mykp/subscription/",
+    "aliases": ["кинопоиск", "кп"]
+  },
+  {
+    "slug": "yandex-plus",
+    "display_name": "Яндекс Плюс",
+    "cancel_url": "https://plus.yandex.ru/",
+    "aliases": ["яндекс плюс", "яндекс+", "yandex plus"]
+  },
+  {
+    "slug": "okko",
+    "display_name": "Okko",
+    "cancel_url": "https://okko.tv/settings",
+    "aliases": ["окко"]
+  },
+  {
+    "slug": "ivi",
+    "display_name": "Иви",
+    "cancel_url": "https://www.ivi.ru/profile/subscription",
+    "aliases": ["ivi", "иви"]
+  },
+  {
+    "slug": "wink",
+    "display_name": "Wink",
+    "cancel_url": "https://wink.ru/",
+    "aliases": ["винк"]
+  },
+  {
+    "slug": "hulu",
+    "display_name": "Hulu",
+    "cancel_url": "https://help.hulu.com/s/article/cancel-hulu-subscription",
+    "aliases": ["хулу", "hulu"]
+  },
+  {
+    "slug": "disney-plus",
+    "display_name": "Disney+",
+    "cancel_url": "https://www.disneyplus.com/account/subscription",
+    "aliases": ["дисней", "disney plus", "disney+"]
+  },
+  {
+    "slug": "chatgpt",
+    "display_name": "ChatGPT Plus",
+    "cancel_url": "https://chat.openai.com/#settings/ChatGPT-Plus",
+    "aliases": ["chatgpt", "чатгпт", "openai"]
+  },
+  {
+    "slug": "notion",
+    "display_name": "Notion",
+    "cancel_url": "https://www.notion.so/help/cancel-subscription",
+    "aliases": ["ноушн"]
+  },
+  {
+    "slug": "adobe",
+    "display_name": "Adobe",
+    "cancel_url": "https://account.adobe.com/plans",
+    "aliases": ["адоб", "adobe creative cloud"]
+  },
+  {
+    "slug": "icloud",
+    "display_name": "iCloud+",
+    "cancel_url": "https://support.apple.com/ru-ru/HT201383",
+    "aliases": ["айклауд", "icloud"]
+  }
+]
