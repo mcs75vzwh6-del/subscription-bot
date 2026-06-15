@@ -1,6 +1,7 @@
 import OpenAI from "openai";
 import { todayIsoInTimezone } from "./format.js";
 import type { RecordType } from "./db.js";
+const openai = getOpenAI();
 
 export type ParsedSubscription = {
   intent_kind: RecordType;
@@ -27,7 +28,7 @@ export function getOpenAI() {
   return new OpenAI({ apiKey });
 }
 
-const openai = getOpenAI();
+
 
 const SYSTEM_PROMPT = `Ты помощник Telegram-бота для учёта подписок. Пользователь пишет на русском в свободной форме.
 
